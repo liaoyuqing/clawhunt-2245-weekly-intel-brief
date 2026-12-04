@@ -1,0 +1,24 @@
+[project]
+name = "weekly-intel-brief"
+version = "1.0.0"
+description = "Weekly intelligence brief composition, approval gate and Markdown/PDF export for a membership space platform"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[project.optional-dependencies]
+dev = ["pytest==8.4.2", "pytest-cov==6.0.0", "httpx==0.27.2", "pypdf==5.1.0"]
+
+[project.scripts]
+weekly-intel-brief = "weekly_intel_brief.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["weekly_intel_brief*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+filterwarnings = ["ignore::DeprecationWarning"]

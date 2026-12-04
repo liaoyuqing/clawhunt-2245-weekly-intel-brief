@@ -1,0 +1,11 @@
+$ python tools/build_samples.py --samples samples --checks docs/checks
+$ started_at_utc 2026-12-04T16:23:01Z
+$ cwd weekly-intel-brief
+---- stdout ----
+{"metrics": "docs/checks/export-metrics.json", "issue": "2026-W44", "included": 12}
+
+---- stderr ----
+INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+INFO  [alembic.runtime.migration] Will assume transactional DDL.
+
+---- EXIT 0 ----

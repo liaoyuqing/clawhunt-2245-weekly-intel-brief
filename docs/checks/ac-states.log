@@ -1,0 +1,11 @@
+ac | state item | expected | actual | evidence
+---|---|---|---|---
+AC1 | composed item count | 12 | 12 | docs/checks/export-metrics.json
+AC1 | candidate rows from the window | 19 | 19 | docs/checks/export-metrics.json
+AC1 | section order | subsidy > qualification > tax > finance > ip > industry_news > event_notice | subsidy > qualification > tax > finance > ip > industry_news > event_notice | docs/checks/export-metrics.json
+AC2 | member names in public artefacts | 0 | 0 | docs/checks/public-redaction.log
+AC3 | excluded candidates | 7 | 7 | docs/checks/export-metrics.json
+AC4 | staff.md export | file present, non-empty | 11365 bytes | samples/2026-W44-staff.md
+AC4 | staff.pdf export | file present, non-empty | 69319 bytes | samples/2026-W44-staff.pdf
+AC4 | public.md export | file present, non-empty | 9952 bytes | samples/2026-W44-public.md
+AC4 | public.pdf export | file present, non-empty | 60671 bytes | samples/2026-W44-public.pdf

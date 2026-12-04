@@ -1,0 +1,12 @@
+$ python tools/check_hygiene.py --root .
+$ started_at_utc 2026-12-04T16:23:09Z
+$ cwd weekly-intel-brief
+---- stdout ----
+scanned_files=52
+patterns=9
+findings=0
+RESULT: PASS
+
+---- stderr ----
+
+---- EXIT 0 ----

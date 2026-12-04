@@ -1,0 +1,283 @@
+{
+  "database": "postgresql-16",
+  "schema": "wib_samples_t2245",
+  "projection": "sanitised: no host, port, user or password values are recorded",
+  "generated_at_utc": "2026-12-04T16:23:03Z",
+  "artifact": "fictional-sample-weekly-brief",
+  "server_version": "PostgreSQL 16.16",
+  "issue_no": "2026-W44",
+  "period": {
+    "start": "2026-10-26",
+    "end": "2026-11-01"
+  },
+  "status_after_publish": "published",
+  "item_count": 12,
+  "candidates": 19,
+  "included": 12,
+  "excluded": 7,
+  "by_reason": {
+    "expired": 2,
+    "soft_deleted": 1,
+    "already_included": 1,
+    "missing_source_url": 3
+  },
+  "entries": [
+    {
+      "position": 1,
+      "section": "subsidy",
+      "section_title": "补贴申报",
+      "title": "中小企业技术改造补贴（第二批）申报通知",
+      "published_on": "2026-10-29",
+      "deadline_on": "2026-11-12",
+      "summary_chars": 96,
+      "matched_members": 3
+    },
+    {
+      "position": 2,
+      "section": "subsidy",
+      "section_title": "补贴申报",
+      "title": "制造业数字化转型专项资金申报指南",
+      "published_on": "2026-10-27",
+      "deadline_on": "2026-11-18",
+      "summary_chars": 132,
+      "matched_members": 3
+    },
+    {
+      "position": 3,
+      "section": "subsidy",
+      "section_title": "补贴申报",
+      "title": "绿色工厂创建奖励申报",
+      "published_on": "2026-10-28",
+      "deadline_on": null,
+      "summary_chars": 118,
+      "matched_members": 1
+    },
+    {
+      "position": 4,
+      "section": "qualification",
+      "section_title": "资质认定",
+      "title": "高新技术企业认定（2026 年度第二批）",
+      "published_on": "2026-10-26",
+      "deadline_on": "2026-12-15",
+      "summary_chars": 140,
+      "matched_members": 4
+    },
+    {
+      "position": 5,
+      "section": "qualification",
+      "section_title": "资质认定",
+      "title": "专精特新中小企业复核工作通知",
+      "published_on": "2026-10-30",
+      "deadline_on": null,
+      "summary_chars": 88,
+      "matched_members": 3
+    },
+    {
+      "position": 6,
+      "section": "tax",
+      "section_title": "税收优惠",
+      "title": "研发费用加计扣除政策要点提示",
+      "published_on": "2026-10-26",
+      "deadline_on": "2026-12-31",
+      "summary_chars": 150,
+      "matched_members": 5
+    },
+    {
+      "position": 7,
+      "section": "tax",
+      "section_title": "税收优惠",
+      "title": "小微企业增值税减免延续公告",
+      "published_on": "2026-10-31",
+      "deadline_on": null,
+      "summary_chars": 74,
+      "matched_members": 2
+    },
+    {
+      "position": 8,
+      "section": "finance",
+      "section_title": "融资支持",
+      "title": "科技型企业信用贷款贴息申报",
+      "published_on": "2026-10-27",
+      "deadline_on": "2026-11-25",
+      "summary_chars": 128,
+      "matched_members": 3
+    },
+    {
+      "position": 9,
+      "section": "ip",
+      "section_title": "知识产权",
+      "title": "发明专利授权资助受理通知",
+      "published_on": "2026-10-29",
+      "deadline_on": "2026-12-05",
+      "summary_chars": 104,
+      "matched_members": 3
+    },
+    {
+      "position": 10,
+      "section": "industry_news",
+      "section_title": "行业动态",
+      "title": "区域装备制造产业链配套需求发布（十月）",
+      "published_on": "2026-10-30",
+      "deadline_on": null,
+      "summary_chars": 96,
+      "matched_members": 2
+    },
+    {
+      "position": 11,
+      "section": "industry_news",
+      "section_title": "行业动态",
+      "title": "工业软件国产化替代趋势观察",
+      "published_on": "2026-10-28",
+      "deadline_on": null,
+      "summary_chars": 90,
+      "matched_members": 0
+    },
+    {
+      "position": 12,
+      "section": "event_notice",
+      "section_title": "活动通知",
+      "title": "十一月中旬产业链供需对接会报名",
+      "published_on": "2026-10-31",
+      "deadline_on": "2026-11-10",
+      "summary_chars": 82,
+      "matched_members": 4
+    }
+  ],
+  "exclusions": [
+    {
+      "title": "已被上期简报收录的展会补贴通知",
+      "reason_code": "already_included",
+      "reason_text": "已被往期简报收录"
+    },
+    {
+      "title": "同时过期且缺少链接的融资担保通知",
+      "reason_code": "expired",
+      "reason_text": "截止日期已过，本期不再收录；缺少可用的原文链接"
+    },
+    {
+      "title": "上一批次技改补贴申报（已截止）",
+      "reason_code": "expired",
+      "reason_text": "截止日期已过，本期不再收录"
+    },
+    {
+      "title": "无协议头的行业链接（不可用原文链接）",
+      "reason_code": "missing_source_url",
+      "reason_text": "缺少可用的原文链接"
+    },
+    {
+      "title": "服务型制造示范企业申报（缺原文链接）",
+      "reason_code": "missing_source_url",
+      "reason_text": "缺少可用的原文链接"
+    },
+    {
+      "title": "空链接的税收政策解读（原文链接为空串）",
+      "reason_code": "missing_source_url",
+      "reason_text": "缺少可用的原文链接"
+    },
+    {
+      "title": "已撤销的对接会通知（软删除）",
+      "reason_code": "soft_deleted",
+      "reason_text": "条目已软删除"
+    }
+  ],
+  "artefacts": [
+    {
+      "file": "samples/2026-W44-staff.md",
+      "edition": "staff",
+      "format": "md",
+      "bytes": 11365,
+      "sha256": "ebd5e3a654c18ae842438f05ab5be8e0f47045dc39187cfd2084c43db74bce70",
+      "entries": 12,
+      "lines": 159,
+      "h2_sections": 7,
+      "h3_entries": 12
+    },
+    {
+      "file": "samples/2026-W44-staff.pdf",
+      "edition": "staff",
+      "format": "pdf",
+      "bytes": 69319,
+      "sha256": "ac225164d92d3ce067c608cdc123faa77d19691f6d54fd60ed490c6aa000b97c",
+      "entries": 12,
+      "pages": 4,
+      "text_matches_entries": 12
+    },
+    {
+      "file": "samples/2026-W44-public.md",
+      "edition": "public",
+      "format": "md",
+      "bytes": 9952,
+      "sha256": "a5870763c1a786f7f20419c816b526c2931ec33df1c7b5f2597a0c175cbbf1bc",
+      "entries": 12,
+      "lines": 147,
+      "h2_sections": 7,
+      "h3_entries": 12
+    },
+    {
+      "file": "samples/2026-W44-public.pdf",
+      "edition": "public",
+      "format": "pdf",
+      "bytes": 60671,
+      "sha256": "82176962356d6cc3137233d8f50b95557af3a3537a9149fbc269845290879346",
+      "entries": 12,
+      "pages": 4,
+      "text_matches_entries": 12
+    }
+  ],
+  "export_logs": [
+    {
+      "edition": "public",
+      "format": "md",
+      "bytes": 9948,
+      "sha256": "cf81159b303c48f8196c8a5c200b37d903f073c9616023e4286991f240a5530f"
+    },
+    {
+      "edition": "public",
+      "format": "pdf",
+      "bytes": 60665,
+      "sha256": "764d5d98cf5f2cc23497a35eacf81d8a5f52f8e0c6889a4f6f6481d5731d1849"
+    },
+    {
+      "edition": "public",
+      "format": "md",
+      "bytes": 9952,
+      "sha256": "a5870763c1a786f7f20419c816b526c2931ec33df1c7b5f2597a0c175cbbf1bc"
+    },
+    {
+      "edition": "public",
+      "format": "pdf",
+      "bytes": 60671,
+      "sha256": "82176962356d6cc3137233d8f50b95557af3a3537a9149fbc269845290879346"
+    },
+    {
+      "edition": "staff",
+      "format": "md",
+      "bytes": 11365,
+      "sha256": "ebd5e3a654c18ae842438f05ab5be8e0f47045dc39187cfd2084c43db74bce70"
+    },
+    {
+      "edition": "staff",
+      "format": "pdf",
+      "bytes": 69314,
+      "sha256": "1a4cd0f61044dcc65583f09a0fa1b3961642e55a2df1324e85bb79c05ab70602"
+    },
+    {
+      "edition": "staff",
+      "format": "md",
+      "bytes": 11361,
+      "sha256": "2fe664e989edf33f4021231605062954b3ec2416f5e4880ae0f323b9420ccb12"
+    },
+    {
+      "edition": "staff",
+      "format": "pdf",
+      "bytes": 69319,
+      "sha256": "ac225164d92d3ce067c608cdc123faa77d19691f6d54fd60ed490c6aa000b97c"
+    }
+  ],
+  "schedule": {
+    "cron": "mon 08:00",
+    "timezone": "Asia/Shanghai",
+    "next_run_at": "2026-11-09T08:00:00+08:00",
+    "covers": "2026-W45"
+  }
+}

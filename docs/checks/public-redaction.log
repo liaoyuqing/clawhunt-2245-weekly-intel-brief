@@ -1,0 +1,9 @@
+artefact | scan target | expected | actual | verdict
+---|---|---|---|---
+samples/2026-W44-public.md | member names, short names and uuids | 0 matches | 0 matches | PASS
+samples/2026-W44-public.pdf | member names, short names and uuids | 0 matches | 0 matches | PASS
+samples/2026-W44-staff.md | reverse control: member names present | >= 1 match | 12 matches | PASS
+samples/2026-W44-staff.pdf | reverse control: member names present | >= 1 match | 12 matches | PASS
+summary | public artefacts scanned | 2 | 2 | PASS
+summary | staff artefacts carrying names | 2 | 2 | PASS
+summary | total staff name matches | >= 5 | 24 | PASS

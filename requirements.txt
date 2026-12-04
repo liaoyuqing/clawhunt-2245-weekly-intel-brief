@@ -1,0 +1,11 @@
+# Runtime dependencies. Every package is installed from a local wheel set or a
+# package index; nothing here contacts a foreign SaaS at runtime.
+fastapi>=0.115,<0.116
+uvicorn[standard]>=0.34,<0.35
+SQLAlchemy>=2.0.36,<2.1
+alembic>=1.14,<1.15
+psycopg[binary]>=3.2,<3.3
+redis>=5.0
+pydantic>=2.10,<3
+reportlab>=4.2
+Jinja2>=3.1,<4
